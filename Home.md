@@ -1,4 +1,4 @@
-Welcome to the pairLibrary wiki!
+Welcome to the DeGrado Lab pairLibrary wiki!
 
 Contained in this repository are pdb files for pairs of interacting helices extracted from soluble proteins and membrane proteins taken from a non-redundant set of the Protein Data Bank. The pairs are clustered geometrically and each cluster has a centroid for which relative sequence-structure statistics were compiled. For soluble and membrane proteins, pdb files of both the full length pairs and the "most interacting windows" of each pair are available here, as well as some information about the centroids. Jargon note: The "most interacting window" pdb file is the fragment each full length pair pdb that was the basis of clustering (see article methods). 
 
